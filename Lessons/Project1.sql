@@ -120,5 +120,5 @@ ORDER BY
 LIMIT 25;
 
 select distinct 
-job_country
-from job_postings_facts;
+job_title
+from job_postings_fact;
