@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Wellness | A Data Analyst's Working Day</title>
+<style>
+@page { size: A4; margin: 12mm; }
+:root { --ink: #20302e; --accent: #006b61; --muted: #586763; --rule: #d3dfdb; --pale: #eff6f3; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 10.2pt/1.38 Calibri, "Segoe UI", sans-serif; background: #e8ecea; letter-spacing: 0; }
+.sheet { position: relative; width: 186mm; height: 273mm; margin: 24px auto; padding: 0 0 13mm; background: white; break-after: page; }
+.sheet:last-child { break-after: auto; }
+.running { padding: 0 0 3mm; margin-bottom: 6mm; border-bottom: 1px solid var(--rule); text-transform: uppercase; font-size: 8pt; letter-spacing: 1px; color: var(--accent); }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.15; letter-spacing: 0; }
+h1 { font-size: 29pt; margin: 7mm 0 4mm; }
+h2 { font-size: 23pt; margin: 0 0 5mm; }
+h3 { font-size: 14pt; margin: 5mm 0 2.5mm; color: var(--accent); }
+p { margin: 0 0 3mm; }
+ul, ol { margin: 2mm 0 4mm; padding-left: 5.5mm; }
+li { margin-bottom: 2mm; }
+strong { font-weight: 650; }
+.lead { font-size: 12pt; color: var(--muted); line-height: 1.4; }
+.note { background: var(--pale); border-left: 3px solid var(--accent); padding: 3mm 4mm; margin: 4mm 0; }
+.small { font-size: 9pt; }
+.label { font-size: 8pt; color: var(--accent); text-transform: uppercase; font-weight: 700; letter-spacing: .7px; }
+table { border-collapse: collapse; width: 100%; margin: 3mm 0 4mm; font-size: 9.5pt; }
+th { background: var(--pale); text-align: left; color: var(--accent); font-weight: 700; }
+th, td { padding: 2mm 2.8mm; border-bottom: 1px solid var(--rule); vertical-align: top; }
+tr { break-inside: avoid; }
+td:first-child { font-weight: 600; }
+.schedule th, .schedule td { padding-top: 1.5mm; padding-bottom: 1.5mm; line-height: 1.28; }
+.schedule td:first-child { width: 24mm; white-space: nowrap; }
+.schedule td:last-child { width: 46mm; }
+.footer { position: absolute; bottom: 0; left: 0; right: 0; border-top: 1px solid var(--rule); padding-top: 2mm; display: flex; justify-content: space-between; font-size: 8pt; color: var(--muted); }
+.flow { border-top: 2px solid var(--accent); border-bottom: 1px solid var(--rule); padding: 3mm 0; margin: 4mm 0; font-weight: 600; color: var(--accent); }
+.template { padding: 3.5mm; background: #f4f5f5; font: 9pt/1.45 Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+a { color: #005d76; text-decoration: none; overflow-wrap: anywhere; }
+.sources p { margin-bottom: 4mm; font-size: 9.5pt; }
+@media print { body { background: white; } .sheet { margin: 0; } a { color: #005d76; } * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+@media screen { .sheet { padding-top: 5mm; } }
+</style>
+</head>
+<body>
+
+<section class="sheet">
+<div class="content">
+<div class="running">Career Research / Digital Health / 21 November 2026</div>
+<div class="label">Company research + practical working guide</div>
+<h1>Digital Wellness<br>A Data Analyst's Working Day</h1>
+<p class="lead">The company behind the digital CSIRO Total Wellbeing Diet and Mayo Clinic Diet programs: what it does, what an analyst might do, and what the work actually produces.</p>
+<div class="note"><strong>First, clarify the name.</strong> There is not one organization called "CSIRO Mayo Clinic Diet." The relevant platform company appears to be <strong>Digital Wellness</strong>. CSIRO and Mayo Clinic are separate organizations associated with separate programs. This guide focuses on an analyst at the digital program operator, not a hospital analyst or a CSIRO research scientist.</div>
+<h3>What the official sources establish</h3>
+<table>
+<thead><tr><th>Organization or program</th><th>Verified relationship and work</th></tr></thead>
+<tbody>
+<tr><td>Digital Wellness</td><td>Describes itself as a behavior-change platform powering both programs, with meal plans, tracking, education, coaching, community and movement tools. It also offers partner deployments for healthcare organizations, insurers and employers. [1]</td></tr>
+<tr><td>CSIRO Total Wellbeing Diet</td><td>The program's science page says CSIRO developed the diet and partnered with Digital Wellness in 2015 to create the digital program. Its site licenses CSIRO branding to Digital Wellness. [2, 3]</td></tr>
+<tr><td>Mayo Clinic Diet</td><td>Digital Wellness US LLC and affiliates operate the website, apps and related services on behalf of the Mayo Foundation for Medical Education and Research, according to the program's terms. [5]</td></tr>
+</tbody></table>
+<h3>What customers receive</h3>
+<p>Paid digital weight-management programs: personalized meal plans, food and weight tracking, activity support, educational content, coaching and habit-building features. The CSIRO program also advertises optional meal-replacement shakes. Mayo's terms describe subscription commitments and automatic renewal. These create both product-usage and commercial reporting needs. [2, 4, 5]</p>
+<p><strong>What your work supports:</strong> helping members start successfully, identifying friction, understanding renewals, measuring outcomes responsibly, and supplying trustworthy partner reports.</p>
+<p class="small"><strong>Evidence key:</strong> numbered references identify official public sources, listed on page 10. Pages 2-9 are a proposed working model, not an employee account or a verified job description. All example numbers, schedules, table names and internal artifacts are illustrative. Tool vendors are unconfirmed unless explicitly stated otherwise.</p>
+</div><div class="footer"><span>Independent career guide / Not affiliated with the organizations</span><span>01 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content">
+<div class="running">The Working Day / Illustrative Weekday</div>
+<h2>From first login to handover</h2>
+<p class="lead">A realistic 8:30 am-5:00 pm day for a product and commercial data analyst. You usually investigate one main question, not complete every possible analysis.</p>
+<table class="schedule">
+<thead><tr><th>Time</th><th>Specific activity</th><th>Tools and output</th></tr></thead>
+<tbody>
+<tr><td>8:30-9:00</td><td><strong>Check whether yesterday's data is usable.</strong> Review overnight job status, source timestamps, duplicate payments, missing member IDs and dashboard freshness. Confirm each market's reporting day is complete.</td><td>Orchestrator, SQL, BI.<br>Output: green status or an incident with affected tables and owner.</td></tr>
+<tr><td>9:00-9:20</td><td><strong>Scan the daily scorecard.</strong> Compare paid starts, onboarding, meaningful activity, refunds and renewal failures with the same weekday and recent trends. Separate AU and US, brand, platform and offer.</td><td>BI dashboard.<br>Output: two or three annotated movements, not a screenshot without context.</td></tr>
+<tr><td>9:20-9:35</td><td><strong>Join a short team check-in.</strong> Explain the anomaly, ask whether a release or campaign changed yesterday, and agree the question and decision deadline with the product manager.</td><td>Teams/Slack, ticket board.<br>Output: one scoped analysis ticket.</td></tr>
+<tr><td>9:35-11:00</td><td><strong>Investigate.</strong> Example: first meal-plan views fell for new iOS members. Join enrollments to events, inspect app versions and compare backend plan creation with client tracking.</td><td>SQL editor, event explorer.<br>Output: reproducible cohort table and working hypothesis.</td></tr>
+<tr><td>11:00-12:00</td><td><strong>Validate with engineering and product.</strong> Check event definitions, test accounts, late events and release notes. Ask an engineer to reproduce missing telemetry. Distinguish missing measurement from actual member friction.</td><td>SQL, logs via authorized access, ticket.<br>Output: supported finding and assigned action.</td></tr>
+<tr><td>12:00-12:30</td><td><strong>Lunch.</strong> Urgent incidents may alter the schedule; this is not a required company timetable.</td><td>Protected break.</td></tr>
+<tr><td>12:30-2:00</td><td><strong>Improve the reporting layer.</strong> Add a version/platform breakdown to an existing daily model, write uniqueness and relationship tests, and request review. Most days involve maintenance, not a new pipeline.</td><td>SQL/dbt, Git, scheduler.<br>Output: reviewed model change and test results.</td></tr>
+<tr><td>2:00-3:15</td><td><strong>Answer one stakeholder request.</strong> For example, compare renewal outcomes by offer, or prepare an approved de-identified outcomes extract. Confirm the population and intended use before pulling data.</td><td>SQL, BI or approved statistics environment.<br>Output: decision-ready table with caveats.</td></tr>
+<tr><td>3:15-4:15</td><td><strong>Review and publish.</strong> Reconcile totals, check dashboard filters and access, obtain reviewer sign-off, then explain the finding and recommendation to its owner.</td><td>BI, review workflow.<br>Output: verified report and action owner.</td></tr>
+<tr><td>4:15-5:00</td><td><strong>Document and hand over.</strong> Update the ticket, metric definition and runbook only where changed; record unresolved issues, tomorrow's check and next refresh time.</td><td>Git, documentation, team channel.<br>Output: concise end-of-day note.</td></tr>
+</tbody></table>
+<p class="small"><strong>Typical success:</strong> the team knows what happened, whether the measurement is reliable, what to do next, and how to reproduce your answer. You are not expected to produce a new dashboard every day.</p>
+</div><div class="footer"><span>Schedule and deliverables are illustrative, not confirmed company practices</span><span>02 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content">
+<div class="running">Tools / What You Would Actually Use Them For</div>
+<h2>A plausible analytics toolkit</h2>
+<p>The public sources reviewed do <strong>not</strong> establish the company's warehouse, BI platform, orchestration system or analyst programming language. The options below are realistic alternatives, not a claim that Digital Wellness uses them all.</p>
+<table>
+<thead><tr><th>Purpose</th><th>Possible tools</th><th>Concrete daily use</th></tr></thead>
+<tbody>
+<tr><td>Query trusted data</td><td>SQL in VS Code or DBeaver; Snowflake, BigQuery or Microsoft Fabric warehouse</td><td>Join members, subscriptions and events; calculate cohorts; reconcile payments. Usually your main technical tool.</td></tr>
+<tr><td>Dashboards</td><td>Power BI, Tableau or Looker</td><td>Maintain a scorecard; add filters for brand, country, plan, platform and cohort; display data freshness.</td></tr>
+<tr><td>Quick reconciliation</td><td>Excel or Google Sheets in an approved business environment</td><td>Pivot aggregated results, reconcile a finance export, inspect a small approved exception list. Not a replacement for a governed warehouse.</td></tr>
+<tr><td>Product measurement</td><td>GA4 for permitted web analytics; Amplitude or Mixpanel for approved product events</td><td>Inspect onboarding funnels, feature adoption and tracking changes. Do not send health details to ordinary advertising analytics.</td></tr>
+<tr><td>Transformation and tests</td><td>dbt plus SQL; or equivalent warehouse SQL jobs</td><td>Build a repeatable member-day table and test keys, joins, allowed values and business logic.</td></tr>
+<tr><td>Ingestion and scheduling</td><td>Fivetran/Airbyte connectors; Airflow or Azure Data Factory</td><td>Inspect load failures and dependencies. Engineers commonly own connectors, credentials and infrastructure.</td></tr>
+<tr><td>Deeper analysis</td><td>Python with pandas/scipy or R, in an approved environment</td><td>Confidence intervals, experiment checks and repeatable research extracts. Usually occasional, not necessary for every query.</td></tr>
+<tr><td>Versioning and teamwork</td><td>GitHub/GitLab; Jira; Confluence/Notion; Teams/Slack</td><td>Review SQL changes, record metric definitions, track actions and communicate exceptions without exposing member data.</td></tr>
+</tbody></table>
+<h3>One coherent example, not eight platforms to learn</h3>
+<p><strong>Warehouse + SQL editor + Power BI + dbt + Git + a ticket/documentation tool.</strong> Add a statistics language when the analysis requires it. A small team may start with scheduled SQL and fewer tools; a larger operator may separate data engineering, analytics and research.</p>
+<div class="note"><strong>One publicly named technology:</strong> the Mayo Clinic Diet privacy policy identifies <strong>Ketch</strong> for website cookie-consent management. This is evidence about consent tooling, not proof of any warehouse or BI vendor. An analyst might consume authorized consent-state data, but would not necessarily administer Ketch. [7]</div>
+<h3>For your current SQL learning</h3>
+<p>Your existing <strong>DuckDB + VS Code</strong> setup is sufficient to practice joins, CTEs, dates, deduplication and cohort calculations on synthetic data. Learn one dashboard tool next. You do not need a paid cloud stack to simulate this role.</p>
+</div><div class="footer"><span>Vendor examples are unverified unless explicitly identified as public evidence</span><span>03 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content">
+<div class="running">Data Model / Metric Definitions</div>
+<h2>What you query and measure</h2>
+<p>These are <strong>proposed analytics tables</strong>, not the company's schema. A table's <em>grain</em> means exactly what one row represents. Agree the grain before joining anything.</p>
+<table>
+<thead><tr><th>Example table</th><th>One row represents</th><th>Important fields</th></tr></thead>
+<tbody>
+<tr><td>dim_member</td><td>One pseudonymous account per brand</td><td>member_key, brand, country, timezone, test flag</td></tr>
+<tr><td>fact_enrollment</td><td>One program enrollment</td><td>enrollment_id, member_key, paid_start_at, offer</td></tr>
+<tr><td>fact_subscription_event</td><td>One subscription state change</td><td>subscription_id, effective_at, state, access_end_at</td></tr>
+<tr><td>fact_payment</td><td>One financial transaction</td><td>transaction_id, type, amount, currency, settled_at</td></tr>
+<tr><td>fact_product_event</td><td>One deduplicated app/web event</td><td>event_id, member_key, event_at, app_version, name</td></tr>
+<tr><td>fact_weigh_in</td><td>One weight observation</td><td>member_key, observed_at, value, original_unit, source</td></tr>
+<tr><td>fact_consent_event</td><td>One purpose-specific consent change</td><td>member_key, purpose, effective_at, status, policy_version</td></tr>
+</tbody></table>
+<h3>Six definitions you should be able to explain</h3>
+<ol>
+<li><strong>New paid enrollments:</strong> count distinct enrollment IDs reaching a successful first payment in the reporting period. Exclude test accounts; report reversals separately. This is not the number of new email addresses.</li>
+<li><strong>Seven-day activation:</strong> enrollments completing a baseline weight entry and first meal-plan view in the first 168 hours / eligible paid enrollments with a complete 168-hour observation window. This is an example definition requiring product agreement.</li>
+<li><strong>Weekly engaged members:</strong> distinct members with at least one approved meaningful action in a specified seven-day period, such as a food log, weigh-in or coaching attendance. A background app event is not engagement.</li>
+<li><strong>Renewal success:</strong> eligible subscription renewal cycles successfully paid within a defined seven-day grace period / all cycles due with that full follow-up available. Separate voluntary non-renewal from payment failure; do not confuse switching off auto-renew with immediate loss of access.</li>
+<li><strong>Net cash collected:</strong> settled receipts minus settled refunds and chargebacks, by settlement date and currency. This is not recognized revenue; finance owns recognition, taxes and currency conversion policy.</li>
+<li><strong>Week-12 weight change:</strong> 100 x (baseline kg - follow-up kg) / baseline kg, with a prespecified observation window. Publish the reporting denominator and missing-follow-up rate alongside the result. See page 7.</li>
+</ol>
+<div class="note"><strong>Two common mistakes:</strong> joining payments directly to many food logs multiplies the money; aggregate each fact table to a compatible grain first. Combining brands by email can wrongly merge accounts and breach purpose boundaries; use only an approved identity mapping.</div>
+<p class="small"><strong>Every metric needs:</strong> owner, business purpose, numerator, denominator, exclusions, timezone, observation window, source model, refresh time and version. Retain UTC timestamps; derive local dates with an explicit timezone and daylight-saving rules.</p>
+</div><div class="footer"><span>Definitions are proposed examples and must be agreed with stakeholders</span><span>04 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content">
+<div class="running">Pipelines / Repeatable Data Work</div>
+<h2>Three pipelines this business needs</h2>
+<p>A pipeline is a repeatable sequence that collects, cleans, checks and publishes data. An analyst commonly owns the <strong>SQL models, metric logic and validation</strong>; engineers own ingestion and platform reliability. Exact responsibility depends on team size.</p>
+<table>
+<thead><tr><th>Pipeline</th><th>Inputs and transformations</th><th>Output and decision</th></tr></thead>
+<tbody>
+<tr><td>1. Member engagement<br>Daily; perhaps hourly for monitoring</td><td>Approved app events + enrollment data. Deduplicate event IDs, normalize timestamps, exclude tests, map event names and aggregate to member-day and enrollment-week.</td><td>mart_member_day and mart_activation_cohort.<br>Product sees onboarding friction, feature uptake and retention patterns.</td></tr>
+<tr><td>2. Subscription and cash<br>Daily</td><td>Billing transactions + subscription histories + permitted campaign attribution. Reconcile settlements, refunds, cancellations and renewal cycles. Keep currencies separate.</td><td>mart_subscription_day and mart_cash_day.<br>Finance and growth assess cash, refunds, failed renewals and acquisition efficiency.</td></tr>
+<tr><td>3. Outcomes and partner reporting<br>Weekly or monthly</td><td>Authorized enrollments + weigh-ins + approved engagement measures. Convert units, apply agreed baseline/follow-up windows, assess missing data and apply disclosure controls.</td><td>Versioned outcomes cohort and approved aggregate extract.<br>Researchers and partner teams evaluate participation and observed outcomes.</td></tr>
+</tbody></table>
+<h3>Example daily engagement run</h3>
+<div class="flow">Sources &rarr; restricted raw data &rarr; clean staging &rarr; tested marts &rarr; dashboard &rarr; refresh notification</div>
+<ol>
+<li><strong>06:00, ingest:</strong> an engineer-managed job loads changed records using a watermark. Store source IDs, event time, ingestion time and batch ID. Retain raw data only under the approved retention policy.</li>
+<li><strong>06:20, stage:</strong> deduplicate by stable ID, apply schema rules and handle deletion records. Reprocess a rolling 72-hour example window for late arrivals; use an approved backfill for older corrections.</li>
+<li><strong>06:40, model:</strong> join on approved keys, construct local reporting days, create member-day aggregates and calculate only fully observed activation cohorts.</li>
+<li><strong>07:00, test:</strong> enforce unique member/date/brand keys, valid relationships, nonnegative counts and activation numerator no larger than denominator. Compare volumes with weekday-aware baselines.</li>
+<li><strong>07:15, publish:</strong> refresh BI only after required tests pass. Record run ID, processed interval, counts, freshness and model version. A rerun should not double-count rows.</li>
+</ol>
+<p><strong>Failure example:</strong> a missing event feed should block the affected engagement refresh, leave the last good result clearly marked stale and alert its owner. Do not report missing data as zero activity. Billing reporting can continue if its independent inputs passed.</p>
+<p class="small"><strong>Clock caveat:</strong> the times above describe one market's hypothetical schedule. A Sydney morning job cannot treat the still-running US calendar day as complete. Use source completeness watermarks and market-specific cutoff times.</p>
+</div><div class="footer"><span>Pipeline designs, model names, timing and thresholds are illustrative</span><span>05 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content">
+<div class="running">Worked Example / From Anomaly to Decision</div>
+<h2>"Did onboarding get worse?"</h2>
+<p class="lead">A fictional but realistic assignment: the product manager sees fewer new paid members viewing their first meal plan after an iOS release.</p>
+<div class="note"><strong>All numbers below are invented for training.</strong> They are not Digital Wellness performance data. Use paid cohorts whose first 24 hours are fully observed and whose event feeds have passed freshness checks.</div>
+<table>
+<thead><tr><th>Comparable cohort</th><th>Eligible enrollments</th><th>First view within 24h</th><th>Rate</th></tr></thead>
+<tbody>
+<tr><td>Previous iOS cohort</td><td>500</td><td>350</td><td>70%</td></tr>
+<tr><td>New iOS cohort</td><td>500</td><td>250</td><td>50%</td></tr>
+<tr><td>Android comparison, before</td><td>400</td><td>280</td><td>70%</td></tr>
+<tr><td>Android comparison, after</td><td>400</td><td>276</td><td>69%</td></tr>
+</tbody></table>
+<h3>Your investigation, step by step</h3>
+<ol>
+<li><strong>Scope the question.</strong> Measure first view in [paid_start_at, paid_start_at + 24 hours), not lifetime views. Compare the same brand, market, weekday pattern and plan mix; break out acquisition channel and app version.</li>
+<li><strong>Check the denominator.</strong> Count distinct enrollments, not joined rows. Exclude test accounts and immature cohorts consistently. Keep refunded enrollments visible rather than silently changing historical eligibility.</li>
+<li><strong>Check the tracking.</strong> Is the event missing only in the new app version? Did its name or payload change? Did consent behavior change? Inspect event lag and compare against backend plan creation.</li>
+<li><strong>Triangulate.</strong> Suppose backend plan creation stays broadly stable and engineering reproduces a missing view event. This supports a measurement defect; it does not prove every member successfully viewed a plan.</li>
+<li><strong>Report the right conclusion.</strong> Recorded iOS views fell by <strong>20 percentage points</strong>, or about <strong>28.6% relative</strong>. The evidence points to under-recording. Android is a diagnostic comparison, not a randomized control.</li>
+<li><strong>Assign and verify.</strong> Engineering fixes tracking; product accepts the measurement caveat; the analyst checks a fully observed post-fix cohort and annotates the dashboard. Backfill only if an authoritative record supports it.</li>
+</ol>
+<h3>What you send, instead of a vague chart</h3>
+<div class="template">Question: Did first meal-plan viewing decline after the iOS release?
+Finding: Recorded 24h views fell from 350/500 to 250/500.
+Evidence: New-version event gap; backend plan creation broadly stable;
+          missing telemetry reproduced by engineering.
+Decision: Treat this view metric as unreliable for the affected version.
+Owner: Mobile engineer owns repair; analyst owns post-fix validation.
+Caveat: Actual plan viewing cannot be reconstructed from creation alone.
+Next check: First complete post-fix 24h cohort, plus ingestion allowance.</div>
+<p class="small"><strong>What this demonstrates:</strong> SQL, funnel analysis, data-quality judgment, clear arithmetic, collaboration and a practical recommendation. The valuable outcome is a correct decision, not merely finding a falling line.</p>
+</div><div class="footer"><span>Fictional case study / No company data used</span><span>06 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content">
+<div class="running">Health Outcomes / Privacy / Analytical Limits</div>
+<h2>Health data raises the standard</h2>
+<p>The CSIRO program's privacy policy specifically describes de-identified data sharing with CSIRO for evaluating website tools, program effectiveness and participant outcomes, including food diaries, exercise logs and weigh-ins. This is a concrete reason an analyst might prepare research-ready extracts. [6]</p>
+<h3>A defensible week-12 outcome report</h3>
+<ol>
+<li><strong>Lock the protocol first.</strong> Example: eligible paid enrollments old enough to complete day 90; baseline is the first valid weight in days 0-7; follow-up is the observation closest to day 84 within days 77-90. Define ties and exclude future observations consistently.</li>
+<li><strong>Normalize, do not guess.</strong> Convert pounds to kilograms using the recorded unit. Flag missing units, duplicate records and suspicious changes for review. Clinical/research owners approve plausibility rules; analysts do not silently remove inconvenient outcomes.</li>
+<li><strong>Show the full flow.</strong> Fictional example: 1,000 mature enrollments, 900 valid baselines, 600 baseline/follow-up pairs. Paired-data coverage is 600/1,000 = 60%; follow-up among baseline holders is 600/900 = 66.7%.</li>
+<li><strong>Report the limitation prominently.</strong> An average among those 600 is a paired-observation result, not an outcome for all 1,000. Compare observed and missing groups; agree sensitivity analysis with a statistician. Missing weight is not zero weight change.</li>
+<li><strong>Separate association from causation.</strong> Members who log more may lose more weight because of motivation, baseline differences or other factors. An observational association does not prove that logging caused the difference.</li>
+</ol>
+<h3>Daily privacy behavior, not just annual training</h3>
+<ul>
+<li><strong>Use minimum necessary data.</strong> Query pseudonymous keys through approved views. Do not put names, weights, diagnoses or raw support messages into chat, personal spreadsheets, public AI tools or a public repository.</li>
+<li><strong>Check purpose and permission.</strong> Service delivery, research, marketing and partner reporting have different rules. The Mayo policy says its service-texting platform is separate from the marketing database; do not automatically merge them. [7]</li>
+<li><strong>Respect jurisdiction and contracts.</strong> The AU policy cites the Australian Privacy Principles. Mayo's policy says Digital Wellness is not a HIPAA covered entity, although it may act as a business associate in some contexts. Do not assume every diet-app record is HIPAA PHI. [6, 7]</li>
+<li><strong>Control disclosure.</strong> Apply approved access rules and small-group suppression; check re-identification risk before partner exports. Replacing a name with an ID is pseudonymization, not guaranteed anonymization.</li>
+<li><strong>Honor lifecycle controls.</strong> Route deletion, retention, consent withdrawal and security incidents through the designated processes. Do not independently delete production records or export files to personal cloud storage.</li>
+</ul>
+<p class="small"><strong>Role boundary:</strong> an analyst describes data, evaluates measurement and supports decisions. Clinical professionals approve clinical interpretations; privacy/legal owners determine lawful use. This guide is neither medical nor legal advice.</p>
+</div><div class="footer"><span>Policy facts: sources 6 and 7 / Outcome protocol is illustrative</span><span>07 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content">
+<div class="running">Documentation / What Exists When You Finish</div>
+<h2>The end-of-day evidence trail</h2>
+<p>You normally update existing tickets and documentation, not write a long report from scratch. Another analyst should be able to rerun the work, interpret it and know who owns the next step.</p>
+<table>
+<thead><tr><th>Artifact</th><th>Minimum useful content</th><th>When to update</th></tr></thead>
+<tbody>
+<tr><td>Analysis ticket</td><td>Question, decision owner, cohort, deadline, evidence, conclusion, caveats, next action and links to approved results.</td><td>Daily while active.</td></tr>
+<tr><td>Versioned SQL/model</td><td>Readable transformations, parameters, source dependencies, tests, review history and change description.</td><td>When logic changes.</td></tr>
+<tr><td>Metric dictionary</td><td>Definition, grain, population, numerator, denominator, exclusions, timezone, refresh cadence and business owner.</td><td>On a new or changed metric.</td></tr>
+<tr><td>Pipeline runbook</td><td>Schedule, dependencies, freshness target, failure alert, rerun/backfill procedure, escalation contact and access restrictions.</td><td>On operational changes.</td></tr>
+<tr><td>Dashboard change log</td><td>Changed tile/filter, reason, effective date, known breaks in comparability and approval.</td><td>At publication.</td></tr>
+<tr><td>Research/export manifest</td><td>Approved purpose, recipient, cohort version, fields, exclusions, row counts, disclosure checks, retention and approval record.</td><td>For each approved release.</td></tr>
+</tbody></table>
+<h3>Example analysis record</h3>
+<div class="template">Ticket: ANALYTICS-042 (fictional)
+Question: Are new paid iOS members failing to view their meal plan?
+Population: One brand/market; mature 24h cohorts; test accounts excluded.
+Sources: fact_enrollment + fact_product_event + backend plan records.
+Grain: One eligible enrollment; no payment-to-event many-to-many join.
+Validation: Source freshness, duplicate IDs, join counts, cohort maturity.
+Result: 70% to 50% recorded views; tracking defect reproduced.
+Limit: Backend creation is not evidence of a completed client view.
+Action: Engineering repair; dashboard annotation; post-fix cohort check.
+Reproduce: Link reviewed query, parameters, data cutoff and model version.
+Reviewer: Named analyst/product reviewer; approval recorded in ticket.</div>
+<h3>A useful 4:45 pm handover</h3>
+<div class="template">Completed: Investigated the iOS onboarding anomaly; evidence reviewed.
+Data status: Billing current; affected iOS view metric marked unreliable.
+Decision: Do not use that metric to judge the release until validated.
+Ownership: Mobile team owns fix; I own cohort validation after release.
+Pending: Fix release time and first complete post-fix observation window.
+Tomorrow: Recheck affected app version and update the existing ticket.
+Links: Analysis, reviewed query, dashboard annotation, engineering issue.</div>
+<p class="small"><strong>Done means:</strong> reproducible query, appropriate tests passed, population and caveats stated, reviewer identified, access checked, dashboard freshness visible, and an action owner assigned. A chart saved on your laptop is not a completed handover.</p>
+</div><div class="footer"><span>Templates are fictional examples; use approved internal systems</span><span>08 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content">
+<div class="running">Weekly Rhythm / Responsibilities / Preparation</div>
+<h2>What changes from day to day</h2>
+<p class="lead">The stable routine is data checks, analysis, communication and documentation. The deeper question changes with the team's priorities.</p>
+<table>
+<thead><tr><th>Cadence</th><th>Example work</th><th>Who uses it</th></tr></thead>
+<tbody>
+<tr><td>Every working day</td><td>Check freshness; investigate exceptions; maintain agreed metrics; answer a scoped request; update active tickets.</td><td>Product, growth, support and finance.</td></tr>
+<tr><td>Monday</td><td>Review last week's paid starts, activation and renewal cohorts; explain changes in campaign or offer mix.</td><td>Commercial and product leads.</td></tr>
+<tr><td>Tuesday/Wednesday</td><td>Deep-dive on onboarding, meal-plan adoption or support friction; improve one reporting model or dashboard.</td><td>Product manager and engineering.</td></tr>
+<tr><td>Thursday</td><td>Review a preplanned experiment or prepare an approved outcomes cohort with research stakeholders.</td><td>Product, research and clinical advisers.</td></tr>
+<tr><td>Friday</td><td>Summarize decisions and open risks; review documentation, upcoming releases and next week's priorities.</td><td>Team lead and stakeholders.</td></tr>
+<tr><td>Monthly/quarterly</td><td>Reconcile finance reporting, publish approved partner reports, review metric definitions and assess longer-term retention.</td><td>Finance, partner managers and leadership.</td></tr>
+</tbody></table>
+<h3>Examples of the questions people bring you</h3>
+<ul>
+<li><strong>Growth:</strong> "Which campaign brings paid members who actually activate?" Compare cost per paid start and mature activation by campaign; document attribution gaps. Cheap signups alone are not the objective.</li>
+<li><strong>Support:</strong> "Did billing-related tickets rise after the new offer?" Use categorized tickets per 1,000 billed members, not raw counts alone. Avoid unnecessary access to free-text health details.</li>
+<li><strong>Product:</strong> "Does a reminder help members complete onboarding?" For an approved randomized test, define the primary metric, assignment unit, full observation window, sample size and guardrails before launch.</li>
+<li><strong>Partners/research:</strong> "How many eligible members enrolled, remained engaged and supplied follow-up measurements?" Report denominators and missingness, using only the approved data-sharing scope.</li>
+</ul>
+<h3>A practical learning sequence for you</h3>
+<p><strong>First:</strong> SQL joins, GROUP BY, CASE, CTEs and date/time logic. <strong>Next:</strong> window functions for deduplication and first events; cohort tables and data-quality checks. <strong>Then:</strong> Power BI or another single BI tool, Git, metric documentation and basic statistics. Add Python/R and orchestration when needed.</p>
+<p><strong>Portfolio exercise:</strong> create synthetic members, enrollments, transactions, app events and weigh-ins in DuckDB. Produce three views: seven-day activation, renewal success and week-12 outcome coverage. Add duplicate events, pounds/kg values and missing follow-up to test your logic. Deliver one dashboard, a metric dictionary and a one-page decision memo.</p>
+<div class="note"><strong>Ask at interview:</strong> Which product and market does this role own? What are the warehouse and BI tools? Who owns ingestion? How are metrics reviewed? What health-data access is permitted? Is the role mainly product analytics, commercial reporting or research support?</div>
+</div><div class="footer"><span>Proposed cadence and preparation plan / Not a hiring specification</span><span>09 / 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="content sources">
+<div class="running">Sources / Research Notes</div>
+<h2>What this report is based on</h2>
+<p>Official public pages consulted on <strong>21 November 2026</strong>. Website content and policies can change. Sources are summarized in original language; company claims are not presented as an independent audit.</p>
+<h3>Company, relationships and services</h3>
+<p><strong>[1] Digital Wellness, corporate website.</strong> Identifies both programs, its behavior-change platform and partner deployment categories. Used for company positioning and services, not to verify internal systems or clinical effectiveness.<br><a href="https://www.digitalwellness.com/">https://www.digitalwellness.com/</a></p>
+<p><strong>[2] CSIRO Total Wellbeing Diet, official program website.</strong> Describes meal plans, tracking, coaching/community, optional shakes and licensing in the footer.<br><a href="https://www.totalwellbeingdiet.com/au/">https://www.totalwellbeingdiet.com/au/</a></p>
+<p><strong>[3] CSIRO Total Wellbeing Diet, "The science."</strong> States the diet's CSIRO origins and the 2015 partnership with Digital Wellness to create the digital program.<br><a href="https://www.totalwellbeingdiet.com/au/the-diet/the-science/">https://www.totalwellbeingdiet.com/au/the-diet/the-science/</a></p>
+<p><strong>[4] Mayo Clinic Diet, official program website.</strong> Describes personalized plans, food journaling, weight tracking, physical activity and lifestyle coaching support.<br><a href="https://diet.mayoclinic.org/">https://diet.mayoclinic.org/</a></p>
+<p><strong>[5] Mayo Clinic Diet, Terms of Use.</strong> Identifies Digital Wellness US LLC and affiliates as operator on behalf of the licensor; describes subscriptions, renewals and service boundaries. Page revision shown: 30 October 2026.<br><a href="https://diet.mayoclinic.org/us/terms-of-use/">https://diet.mayoclinic.org/us/terms-of-use/</a></p>
+<h3>Data use and privacy</h3>
+<p><strong>[6] CSIRO Total Wellbeing Diet, AU Privacy Policy.</strong> Identifies SP Health Co Pty Ltd and Digital Wellness Pty Ltd; covers health information, Australian privacy obligations and de-identified sharing with CSIRO for evaluation and research. Relevant sections: B, E, F and N. Version 2.0, 12 August 2026.<br><a href="https://www.totalwellbeingdiet.com/au/privacy-policy/">https://www.totalwellbeingdiet.com/au/privacy-policy/</a></p>
+<p><strong>[7] Mayo Clinic Diet, Privacy Policy and Consumer Health Data Notice.</strong> Describes data categories, Ketch consent management, service-texting/marketing separation, conditional HIPAA business-associate status and consumer health-data restrictions. Effective date shown: 30 October 2026.<br><a href="https://diet.mayoclinic.org/us/privacy-policy/">https://diet.mayoclinic.org/us/privacy-policy/</a></p>
+<h3>Boundaries of the research</h3>
+<ul>
+<li>No internal dashboards, employee interviews, current analyst job description or proprietary data were accessed. The exact organization chart, tools, work hours and ownership boundaries remain unverified.</li>
+<li>This is a practical career simulation grounded in public services and data policies, not a report of actual employee routines. All internal schemas, schedules, examples and numerical results are invented.</li>
+<li>No independent assessment of weight-loss claims was performed. Clinical effectiveness requires examining the underlying studies, methods, populations and missing-data handling.</li>
+</ul>
+<p class="small"><strong>Bottom line:</strong> expect a mixture of SQL, quality checks, product/commercial analysis, careful handling of health data and clear communication. The job is to turn reliable measurements into decisions while making uncertainty visible.</p>
+</div><div class="footer"><span>Research checked 21 November 2026 / Sources linked above</span><span>10 / 10</span></div>
+</section>
+</body>
+</html>

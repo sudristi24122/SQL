@@ -6,13 +6,13 @@
         "*.tsv": "duckdb.dataFileViewer",
         "*.xlsx": "duckdb.dataFileViewer"
     },
-    "duckdb.defaultDatabase": "data_jobs",
+    "duckdb.defaultDatabase": "md_information_schema",
     "duckdb.databases": [
         {
             "alias": "data_jobs",
             "type": "manual",
             "sql": "ATTACH 'md:data_jobs';",
-            "attached": true
+            "attached": false
         }
     ],
     "duckdb.resultsLocation": "beside",

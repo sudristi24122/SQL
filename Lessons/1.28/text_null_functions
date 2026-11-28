@@ -1,0 +1,88 @@
+
+select length ('SQL');
+
+SELECT LOWER('SQL');
+
+SELECT LEFT ('SQL',2);
+
+SELECT RIGHT ('SQL',2);
+
+SELECT SUBSTRING ('SQL',2, 2);
+
+SELECT CONCAT ('SQL','-', 'functions');
+
+select 'sql'|| '-' || 'functions';
+
+select '   sql';
+
+select trim ('     sql');
+
+SELECT REPLACE('SQL', 'Q', '_');
+
+SELECT 
+REGEXP_REPLACE ('sudristi1april@gmail.com', '^.*(@[^ ]+)$', '\1') AS email_domain;
+
+--FINAL EXAMPLE
+WITH title_lower AS (
+    SELECT job_title, LOWER(TRIM(job_title)) AS job_title_clean
+    FROM job_postings_fact
+)
+SELECT 
+    job_title_clean,
+    CASE  
+        WHEN job_title_clean LIKE '%data%' AND job_title_clean LIKE '%analyst%'
+            THEN 'Data Analyst'
+        WHEN job_title_clean LIKE '%data%' AND job_title_clean LIKE '%engineer%'
+            THEN 'Data Engineer'
+        WHEN job_title_clean LIKE '%data%' AND job_title_clean LIKE '%scientist%'
+            THEN 'Data Scientist'
+        ELSE 'other'
+    END AS job_category,
+FROM title_lower
+ORDER BY RANDOM()
+LIMIT 30;
+
+
+ -- null if/ null 
+ select nullif(10,20);
+
+
+SELECT 
+    MEDIAN(NULLIF(salary_year_avg, 0)) AS median_yearly_salary,
+    MEDIAN(NULLIF(salary_hour_avg, 0)) AS median_hourly_salary
+FROM job_postings_fact
+WHERE salary_year_avg IS NOT NULL
+   OR salary_hour_avg IS NOT NULL;
+
+select 
+salary_year_avg, 
+salary_hour_avg
+from 
+job_postings_fact
+where salary_hour_avg is not null or salary_year_avg is not null
+order by salary_hour_avg
+limit 10;
+
+select 
+salary_year_avg, 
+salary_hour_avg,
+coalesce(salary_year_avg, salary_hour_avg*2080)
+from 
+job_postings_fact
+where salary_hour_avg is not null or salary_year_avg is not null
+limit 10;
+
+--final example with coalesce
+select 
+job_title_short, 
+salary_hour_avg, 
+salary_year_avg,
+coalesce(salary_year_avg, salary_hour_avg*2080) as  standardized_salary,
+  case
+            when    coalesce(salary_year_avg, salary_hour_avg*2080) <75000 then 'low'
+            when   coalesce(salary_year_avg, salary_hour_avg*2080) <150000 then 'medium'
+            when   coalesce(salary_year_avg, salary_hour_avg*2080) is null then 'missing'
+            else 'high'
+            end as salary_bucket
+            from job_postings_fact
+            order by standardized_salary desc;
