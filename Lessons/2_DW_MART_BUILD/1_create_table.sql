@@ -1,0 +1,1 @@
+-- step 1 data warehouse-create star schema table
